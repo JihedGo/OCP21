@@ -2,6 +2,19 @@ package com.ocp.operators;
 
 public class JavaOperators {
     public static void main(String[] args) {
-        System.out.println(1 << 2);
+        int x = 1;
+        int z;
+        try {
+            z = 100 / --x ;
+            System.out.println(z);
+
+        }catch( Exception e ) {
+            System.out.println("bang");
+        }
+        System.out.println(x);
+        System.out.println(7%4);
+        int [] ia = {0,1,2,3};
+        int idx   = ((int)(Math.random() * 101) - 50);
+        System.out.println(ia[idx%ia.length]);
     }
 }
